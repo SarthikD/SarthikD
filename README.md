@@ -94,6 +94,6 @@ I'm a Node.js backend developer with 2+ years of experience building scalable RE
 
 ## 📫 Let's Connect
 
-I'm open to backend, automation, and Node.js opportunities. Feel free to reach out via [LinkedIn](https://linkedin.com/in/sarthik-dobariya) or [email](mailto:sarthikbdobariya12@gmail.com).
+Feel free to reach out via [LinkedIn](https://linkedin.com/in/sarthik-dobariya) or [email](mailto:sarthikbdobariya12@gmail.com).
 
 <p align="center">⭐ Thanks for stopping by!</p>
